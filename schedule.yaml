@@ -1,0 +1,14 @@
+
+# Pothole monitoring schedule
+
+runtime:
+  TEST_MODE: true
+
+day_pothole_tests:
+  models:
+    - "pothole.pt"
+  times:
+    - "07:00"
+    - "10:00"
+    - "13:00"
+    - "16:00"
