@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "Pothole Detection and Temporal Event Monitoring"
+authors:
+  - name: "Sugeerthi M S"
+type: software
+repository-code: "https://github.com/sugeerthi2023/Pothole-Detection-Reproducibility"
+abstract: >-
+  Source code for a YOLOv11s-based pothole detection and temporal event
+  monitoring framework for road infrastructure facility management.
+  The implementation processes prerecorded video, applies temporal
+  validation to pothole detections, and records confirmed events.
+license: MIT
