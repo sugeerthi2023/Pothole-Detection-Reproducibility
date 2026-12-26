@@ -1,0 +1,13 @@
+
+runtime:
+  TEST_MODE: true
+  DEBUG_OVERLAY: true
+  EXPORT_CLIPS: false
+  FRAME_SKIP: 2
+  RESIZE_WIDTH: 640
+
+video_sources:
+  pothole_test: "videos/your_test_video.mp4"
+
+confidence_thresholds:
+  pothole: 0.20
