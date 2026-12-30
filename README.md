@@ -59,7 +59,7 @@ The application supports a manual pothole inference run using prerecorded video.
 After installing the required dependencies and configuring the model path, video source and application settings, execute:
 
 ```bash
-python main.py --run-pothole-now
+python main_registry_integrated.py --run-pothole-now
 ```
 
 The `--run-pothole-now` argument manually triggers one pothole inference run. It is particularly relevant when `TEST_MODE` is enabled, because automatic scheduled execution is disabled in that mode.
