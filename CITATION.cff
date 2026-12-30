@@ -11,3 +11,8 @@ abstract: >-
   The implementation processes prerecorded video, applies temporal
   validation to pothole detections, and records confirmed events.
 license: MIT
+## Code Availability
+
+The source code for this study is available at:
+
+https://github.com/sugeerthi2023/Pothole-Detection-Reproducibility
